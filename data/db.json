@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-27T08:55:25.178Z",
+  "lastUpdated": "2026-11-30T04:57:00.284Z",
   "businessProfile": {
     "name": "CM Care and Coaching",
-    "initials": "CM",
     "tagline": "Personal Training & Rehab Coaching",
+    "initials": "CM",
     "email": "cmcareandcoaching@gmail.com",
     "phone": "07544390168",
     "address": "United Kingdom",
-    "bankName": "TSB",
     "bankAccountName": "Christine Moneypenny",
+    "bankName": "TSB",
     "sortCode": "77-20-24",
     "accountNumber": "50027160",
     "paymentTerms": "Please make the payment by the due date. \nSessions cancelled within 24 hours will be charged\n\nThank you 😀️"
@@ -961,6 +961,16 @@
       "month": "2026-11",
       "quantity": 1,
       "unitPrice": 43.5,
+      "notes": ""
+    },
+    {
+      "id": "ses_mx2sqd7t_txig",
+      "clientId": "cl_3",
+      "sessionTypeId": "st_mwer5vzz_llwu",
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "quantity": 1,
+      "unitPrice": 32.5,
       "notes": ""
     }
   ],
