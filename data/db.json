@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-30T05:05:31.599Z",
+  "lastUpdated": "2026-11-30T05:24:42.838Z",
   "businessProfile": {
     "name": "CM Care and Coaching",
     "tagline": "Personal Training & Rehab Coaching",
@@ -133,7 +133,7 @@
         "st_3"
       ],
       "status": "active",
-      "notes": "Favourite Client\nPB - Chest Press 140kg",
+      "notes": "",
       "createdAt": "2026-11-13T08:52:00.000Z"
     },
     {
@@ -1217,6 +1217,14 @@
   "invoiceOverrides": {
     "cl_2_2026-11": {
       "invoiceNumber": "INV-202611-002",
+      "issueDate": "2026-11-30",
+      "dueDate": "2026-12-14",
+      "discount": 0,
+      "customNote": "",
+      "displayMode": "itemized"
+    },
+    "cl_1_2026-11": {
+      "invoiceNumber": "INV-202611-001",
       "issueDate": "2026-11-30",
       "dueDate": "2026-12-14",
       "discount": 0,
