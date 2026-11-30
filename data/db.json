@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "lastUpdated": "2026-11-30T05:00:40.750Z",
+  "lastUpdated": "2026-11-30T05:00:56.970Z",
   "businessProfile": {
     "name": "CM Care and Coaching",
     "tagline": "Personal Training & Rehab Coaching",
@@ -1181,6 +1181,26 @@
       "month": "2026-11",
       "quantity": 1,
       "unitPrice": 43.5,
+      "notes": ""
+    },
+    {
+      "id": "ses_mx2svfum_rleq",
+      "clientId": "cl_23",
+      "sessionTypeId": "st_mwer2hfc_raex",
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "quantity": 1,
+      "unitPrice": 37.5,
+      "notes": ""
+    },
+    {
+      "id": "ses_mx2svgmd_lnfs",
+      "clientId": "cl_23",
+      "sessionTypeId": "st_mwer2hfc_raex",
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "quantity": 1,
+      "unitPrice": 37.5,
       "notes": ""
     }
   ],
